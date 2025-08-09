@@ -5,17 +5,19 @@ import AdminPage from './modules/admin/pages/page';
 import AdminLayout from './layout/admin-layout';
 import DetailsPage from './modules/admin/pages/[details]';
 import VotePage from './modules/users/pages/vote_page';
+import SignUpPage from './modules/users/pages/signup';
 
 export const ABKRoutes = (
-	<>
-		<Routes>
-			<Route path="/" element={<UsersPage />} />
-			<Route path="/vote" element={<VotePage />} />
-			<Route path="/login" element={<LoginPage />} />
-			<Route path="/dashboard/auditions" element={<AdminLayout />}>
-				<Route index element={<AdminPage />} />
-				<Route path=":id" element={<DetailsPage />} />
-			</Route>
-		</Routes>
-	</>
+  <>
+    <Routes>
+      <Route path="/" element={<UsersPage />} />
+      <Route path="/vote" element={<VotePage />} />
+      <Route path="/signup" element={<SignUpPage />} />
+      <Route path="/login" element={<LoginPage />} />
+      <Route path="/dashboard/auditions" element={<AdminLayout />}>
+        <Route index element={<AdminPage />} />
+        <Route path=":id" element={<DetailsPage />} />
+      </Route>
+    </Routes>
+  </>
 );
